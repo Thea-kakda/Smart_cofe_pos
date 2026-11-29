@@ -1,0 +1,6 @@
+{
+  "name": "SMART Coffee & Bakery POS and Production Display",
+  "description": "Production-ready multi-language POS and kitchen/barista/bakery display system with real-time queues, dynamic product customizations, KHQR and cash checkout, inventory tracking, and role-based access.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
